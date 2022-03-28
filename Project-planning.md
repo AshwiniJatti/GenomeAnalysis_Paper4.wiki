@@ -13,3 +13,9 @@ Sample DNA was extracted from D. zibethinus Musang King durian fruit stalk.
 ![image](https://user-images.githubusercontent.com/95354234/160247991-03b16029-2a9f-4c59-a768-d0530a7fcb20.png)
 
 
+### Work Flow:
+![](chart.png)
+
+
+
+
