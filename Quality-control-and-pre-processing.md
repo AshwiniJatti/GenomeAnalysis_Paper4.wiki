@@ -6,3 +6,7 @@ FastQC is one of the quality control tool used to do some checks on raw sequence
 ![](https://github.com/AshwiniJatti/GenomeAnalysis_Paper4/blob/main/FastQC_Untrimmed_01.png)
 
 Figure 1: FastQC report for untrimmed transcriptome data
+
+Since canu operates in three phases: correction, trimming and assembly, I did not used FastQC and trimmomatic tools for PacBio data. The correction phase will improve the accuracy of bases in reads. The trimming phase will trim reads to the portion that appears to be high-quality sequence.
+
+
