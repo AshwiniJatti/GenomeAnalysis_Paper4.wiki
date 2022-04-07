@@ -4,3 +4,5 @@ FastQC is one of the quality control tool used to do some checks on raw sequence
 
 
 ![](https://github.com/AshwiniJatti/GenomeAnalysis_Paper4/blob/main/FastQC_Untrimmed_01.png)
+
+Figure 1: FastQC report for untrimmed transcriptome data
