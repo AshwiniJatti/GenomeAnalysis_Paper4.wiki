@@ -1,0 +1,1 @@
+Alignment was completed by BWA tool. This software package mapped the illumina DNA reads against a canu DNA assembly, which was the reference genome. 
