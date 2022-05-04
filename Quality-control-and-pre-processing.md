@@ -7,7 +7,9 @@ FastQC is one of the quality control tool used to do some checks on raw sequence
 
 Figure 1: FastQC report for untrimmed transcriptome data
 
+## Pre-processing
 
+It was achieved using trimmomatic tool. Trimmomatic can be used to trim and crop FASTQ data as well as to remove adapters.
 
 ![](https://github.com/AshwiniJatti/GenomeAnalysis_Paper4/blob/main/Images/trimm_FastQC.png)
 
