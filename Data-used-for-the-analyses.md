@@ -1,4 +1,4 @@
-In this project we have used three different types of data. Those are as follows:-
+Data used for the analysis are as follows:-
 
 ### 1. Illumina data
 SRR6058604_scaffold_11.1P.fastq.gz
