@@ -10,7 +10,7 @@ SRR6058604_scaffold_11.2U.fastq.gz
 SRR6037732_scaffold_11.fq.gz
 
 ### 3. Transcriptome data
-## Trimmed
+### Trimmed
 SRR6040092_scaffold_11.1.fastq.gz
 SRR6040092_scaffold_11.2.fastq.gz
 SRR6040093_scaffold_11.1.fastq.gz
@@ -28,6 +28,6 @@ SRR6156067_scaffold_11.2.fastq.gz
 SRR6156069_scaffold_11.1.fastq.gz
 SRR6156069_scaffold_11.2.fastq.gz
 
-## Untrimmed
+### Untrimmed
 SRR6040095_scaffold_11.1.fastq.gz
 SRR6040095_scaffold_11.2.fastq.gz
