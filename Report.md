@@ -45,12 +45,17 @@ Canu was used to perform the denovo DNA assembly. Since canu operates in three p
 
 Script used for the assembly-
 
-``canu -p durian_pacbio_assembly_11_27m -d /home/ashwi/genome_analysis/data/analyses/01_assemblyDNA/durian_pacbio_11_27m genomeSize=27m \
+``canu -p durian_pacbio_assembly_11_27m -d /home/ashwi/genome_analysis/data/analyses/01_assemblyDNA/durian_pacbio_11_27m genomeSize=27m 
  useGrid=false -pacbio-raw /home/ashwi/genome_analysis/data/raw_data/pacbio_data/SRR6037732_scaffold_11.fq.gz``
 
 
 ### Assembly improvement:
 Draft genome assembly was improved by Pilon, which corrects bases, fixes mis-assemblies and fills gaps.
+
+Script-
+
+`java -jar $PILON_HOME/pilon.jar --genome /home/ashwi/genome_analysis/data/analyses/01_assemblyDNA/durian_pacbio_11_27m/durian_pacbio_assembly_11_27m.contigs.fasta --bam /home/ashwi/genome_analysis/data/analyses/bwa/bwa_res.sorted.bam --output pilon_correction --outdir /home/ashwi/genome_analysis/data/analyses/pilon --diploid --threads 4`
+
 
 ### Assembly quality assessment:
 Quest was used to evaluate the genome assembly
