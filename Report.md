@@ -58,13 +58,16 @@ Script:-
 
 
 ### Assembly quality assessment:
-Quest was used to evaluate the genome assembly. 
+Quest was used to evaluate the genome assembly. Since it can be used both with and without reference genome, It was used for both canu generated assembly and pilon corrected assembly with ncbi reference genome and without reference genome.
 
 Script:-
 
-`quast.py -o /home/ashwi/genome_analysis/data/analyses/quast/QuastOnPilon_ref_ncbi `
- `-R /home/ashwi/genome_analysis/data/analyses/sequence.fasta `
+`quast.py -o /home/ashwi/genome_analysis/data/analyses/quast/QuastOnPilon_ref_ncbi -R /home/ashwi/genome_analysis/data/analyses/sequence.fasta `
  `/home/ashwi/genome_analysis/data/analyses/pilon/pilon_correction.fasta`
+
+### Assembly masking:
+
+
 
 ## Result
 
